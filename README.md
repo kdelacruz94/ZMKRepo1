@@ -351,7 +351,7 @@ no hold-tap or timing. This repurposes the more inward of the two unused PIP/PBP
 placeholders; it is closer to the typing columns and needs no layer or modifier
 hold. Position 2 remains reserved for PIP/PBP.
 
-`F13` is dictation, `F14` is mute, and `F15` is already on Function. No existing
+`F13` is dictation, `F14` is mute, and `F15` toggles MoErgoLayerViz. No existing
 `F16` binding was found in the keymap, layout JSON, README key tables, or the
 repo's Windows/CachyOS host notes. Live OS bindings cannot be confirmed here:
 the host configurations are outside this repo. CachyOS needs its own host binding
@@ -376,7 +376,7 @@ documents the legacy path until the remap is retired.
 
 | Position | Key | Output |
 |---|---|---|
-| 5 | Right C2R1 | `&none` (herdr last pane has no app command) |
+| 5 | Right C2R1 | `F15` · Toggle MoErgoLayerViz |
 | 6 | Right C3R1 | Win+Ctrl+Left — previous workspace |
 | 7 | Right C4R1 | Win+Shift+F |
 | 8 | Right C5R1 | Win+Alt+] (`oem_6` on Windows) |

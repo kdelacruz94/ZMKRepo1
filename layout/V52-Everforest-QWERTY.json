@@ -168,7 +168,15 @@
         }
       },
       {
-        "value": "&none"
+        "value": "&kp",
+        "params": [
+          {
+            "value": "F15"
+          }
+        ],
+        "decoration": {
+          "description": "Toggle MoErgoLayerViz (F15)."
+        }
       },
       {
         "value": "&kp",
